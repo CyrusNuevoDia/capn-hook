@@ -78,3 +78,5 @@ When those changes land on `main`, the `release-cli` workflow runs `just check`,
 # Ultracite Code Standards
 
 This project uses **Ultracite** (Biome) for formatting and linting: `bun x ultracite fix` to format, `bun x ultracite check` to verify — wrapped by `just fmt` / `just check`. Run `fix` before committing; the preset is strict and auto-fixes most issues. Spend review attention on what Biome can't judge: business-logic correctness, naming, API design, edge cases. Don't use `.only`/`.skip` in committed tests.
+
+This codebase is yours: what it's for and how it's built are your call, and you'll keep building on it.
